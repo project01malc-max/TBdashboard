@@ -13,9 +13,9 @@
         yearsKey: ['2023', '2024', '2025', '2026'],
 
         // Block 1: Case Registration
-        totalCases: [12841, 13340, 14813, 10742],
-        male: [6654, 7023, 7652, 5508],
-        female: [6100, 6219, 7083, 5194],
+        totalCases: [12841, 13340, 14813, 10752],
+        male: [6654, 7023, 7652, 5504],
+        female: [6100, 6219, 7083, 5184],
 
         // Block 3: Diagnostic Cascade
         presumptive: [54725, 57679, 65788, 42989],
@@ -26,7 +26,7 @@
 
         // Block 4: HIV
         hivScreened: [646, 635, 2186, 2942],
-        hivPositive: [0, 4, 33, 3],
+        hivPositive: [0, 4, 33, 5],
         art: [0, 4, 2, 2],
 
         // Block 5: DST
@@ -735,7 +735,7 @@
             if (trendEl) {
                 let trendInfo;
                 if (idPrefix === 'hivpos' && latestIdx === 3) {
-                    trendInfo = { text: '3 cases (2 on ART)', type: 'up' };
+                    trendInfo = { text: '5 cases (2 on ART)', type: 'up' };
                 } else if (idPrefix === 'tpt' && latestIdx === 3) {
                     trendInfo = { text: '816 in 9M (3HP: 611)', type: 'up' };
                 } else if (idPrefix === 'hiv' && latestIdx === 3) {
